@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honey Laundry | Kemitraan Premium Salon & Spa Bali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --dark-blue: #004182;
+            --premium-pink: #F4A7BB;
+            --soft-white: #fcfcfc;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+            color: #333;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .section-padding {
+            padding: 100px 20px;
+        }
+
+        .bg-dark-blue { background-color: var(--dark-blue); }
+        .text-dark-blue { color: var(--dark-blue); }
+        .bg-pink { background-color: var(--premium-pink); }
+        .text-pink { color: var(--premium-pink); }
+        .border-pink { border-color: var(--premium-pink); }
+
+        .logo-img { height: 50px; width: auto; }
+        .hero-logo { height: 120px; width: auto; }
+
+        .nav-link:hover { color: var(--premium-pink); transition: 0.3s; }
+
+        .btn-premium {
+            background-color: var(--dark-blue);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 4px;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn-premium:hover {
+            background-color: var(--premium-pink);
+            transform: translateY(-2px);
+        }
+
+        .card-premium {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card-premium:hover {
+            transform: translateY(-10px);
+        }
+
+        .bar-fill {
+            transition: width 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 py-4 shadow-sm">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <img src="https://res.cloudinary.com/dot8xgmrq/image/upload/q_auto/f_auto/v1776174006/LOGO_HONEY_LAUNDRY_wwivng.png" alt="Honey Laundry Logo" class="logo-img">
+                <span class="font-bold tracking-widest text-dark-blue text-sm ml-2 hidden sm:block uppercase">Honey Laundry</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-semibold text-dark-blue tracking-wider items-center">
+                <a href="#keunggulan" class="nav-link">KEUNGGULAN</a>
+                <a href="#layanan" class="nav-link">LAYANAN</a>
+                <a href="#promo" class="nav-link">PROMO</a>
+                <a href="https://wa.me/6282342240701" target="_blank" class="btn-premium">HUBUNGI KAMI</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero (Slide 1) -->
+    <header class="min-h-screen flex items-center justify-center text-center relative overflow-hidden bg-soft-white pt-20">
+        <div class="absolute top-0 right-0 w-1/3 h-1/3 bg-pink opacity-10 rounded-full blur-3xl -mr-20 -mt-20"></div>
+        <div class="container mx-auto px-6 z-10">
+            <div class="mb-12 flex flex-col items-center">
+                <img src="https://res.cloudinary.com/dot8xgmrq/image/upload/q_auto/f_auto/v1776174006/LOGO_HONEY_LAUNDRY_wwivng.png" alt="Honey Laundry Premium Logo" class="hero-logo mb-6">
+                <div class="text-dark-blue tracking-[0.5em] font-semibold">BALI PREMIUM SERVICE</div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold text-dark-blue mb-4">Kemitraan Strategis</h1>
+            <p class="text-xl md:text-2xl text-gray-500 tracking-[0.2em] uppercase mb-8">Eksklusif untuk Salon & Spa Premium di Denpasar</p>
+            <div class="w-20 h-1 bg-pink mx-auto mb-8"></div>
+            <a href="#keunggulan" class="animate-bounce inline-block text-dark-blue mt-10">
+                <i class="fa-solid fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Section 2: Section Title (Slide 2) -->
+    <section id="keunggulan" class="bg-dark-blue py-32 text-center text-white">
+        <div class="container mx-auto px-6">
+            <div class="w-24 h-1 bg-pink mx-auto mb-10"></div>
+            <h2 class="text-4xl md:text-6xl mb-6">Keunggulan Efisiensi Biaya</h2>
+            <p class="text-xl opacity-80 tracking-widest uppercase">Inovasi "Timbang Setelah Kering"</p>
+        </div>
+    </section>
+
+    <!-- Section 3: Masalah vs Solusi (Slide 3) -->
+    <section class="section-padding bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-dark-blue mb-16 relative">
+                Transparansi Penimbangan
+                <span class="absolute -bottom-4 left-0 w-16 h-1 bg-pink"></span>
+            </h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="card-premium p-10 border-l-8 border-gray-400">
+                    <h3 class="text-3xl mb-6 text-dark-blue">Laundry Konvensional</h3>
+                    <p class="mb-6 text-gray-600">Menimbang handuk dalam keadaan <strong>basah/lembab</strong> saat pengambilan.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-red-500 font-semibold">
+                            <i class="fa-solid fa-circle-xmark mt-1"></i>
+                            <span>Berat bertambah 20-30% karena air.</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-red-500 font-semibold">
+                            <i class="fa-solid fa-circle-xmark mt-1"></i>
+                            <span>Biaya membengkak untuk berat air.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-premium p-10 border-l-8 border-pink bg-pink/5">
+                    <h3 class="text-3xl mb-6 text-dark-blue">Honey Laundry Premium</h3>
+                    <p class="mb-6 text-gray-600">Kami melakukan penimbangan <strong>setelah cucian kering sempurna</strong>.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-dark-blue font-semibold">
+                            <i class="fa-solid fa-circle-check mt-1"></i>
+                            <span>Hanya membayar berat kain murni.</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-dark-blue font-semibold">
+                            <i class="fa-solid fa-circle-check mt-1"></i>
+                            <span>Penghematan biaya operasional nyata.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Value (Slide 4) -->
+    <section class="section-padding bg-soft-white overflow-hidden">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-dark-blue mb-16 relative">
+                Kualitas Linen Terjaga
+                <span class="absolute -bottom-4 left-0 w-16 h-1 bg-pink"></span>
+            </h2>
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <p class="text-2xl font-serif italic text-dark-blue border-l-4 border-pink pl-6 py-2">
+                        "Handuk yang lembut dan wangi adalah bagian dari pengalaman premium pelanggan Anda."
+                    </p>
+                    <ul class="space-y-6">
+                        <li class="flex items-center gap-4 text-lg">
+                            <div class="w-10 h-10 rounded-full bg-pink flex items-center justify-center text-white">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <span>Deterjen khusus serat kain halus.</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-lg">
+                            <div class="w-10 h-10 rounded-full bg-pink flex items-center justify-center text-white">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <span>Proses pengeringan suhu terkontrol.</span>
+                        </li>
+                        <li class="flex items-center gap-4 text-lg">
+                            <div class="w-10 h-10 rounded-full bg-pink flex items-center justify-center text-white">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <span>Parfum eksklusif dengan nuansa Bali yang menenangkan.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <div class="absolute -top-10 -right-10 w-full h-full border-4 border-pink/20 rounded-lg"></div>
+                    <!-- Gambar Handuk Mewah -->
+                    <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=800" alt="Handuk Premium Honey Laundry" class="rounded-lg shadow-2xl relative z-10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Chart Comparison (Slide 5) -->
+    <section class="section-padding bg-white">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="text-4xl font-bold text-dark-blue mb-16">Simulasi Efisiensi Pengeluaran</h2>
+            <div class="space-y-12 text-left">
+                <div>
+                    <div class="flex justify-between mb-4 font-semibold text-gray-600">
+                        <span>Laundry Biasa (Penimbangan Basah)</span>
+                        <span>Rp 1.000.000 / bln</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-12 rounded-full overflow-hidden">
+                        <div class="h-full bg-gray-400 bar-fill flex items-center px-6 text-white font-bold" style="width: 100%">100% COST</div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-4 font-semibold text-dark-blue">
+                        <span>Honey Laundry (Penimbangan Kering)</span>
+                        <span>Rp 750.000 / bln</span>
+                    </div>
+                    <div class="w-full bg-gray-200 h-12 rounded-full overflow-hidden">
+                        <div class="h-full bg-dark-blue bar-fill flex items-center px-6 text-white font-bold" style="width: 75%">75% COST (HEMAT 25%)</div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-16 p-8 bg-pink/10 border-l-4 border-dark-blue rounded-r-lg text-left">
+                <p class="text-dark-blue font-semibold text-lg flex items-center gap-4">
+                    <i class="fa-solid fa-lightbulb text-2xl text-pink"></i>
+                    Dengan sistem Timbang Kering, Salon Anda menghemat hingga 25% budget laundry setiap bulannya tanpa mengurangi volume cucian.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Logistics Section Title (Slide 6) -->
+    <section class="bg-dark-blue py-32 text-center text-white">
+        <div class="container mx-auto px-6">
+            <div class="w-24 h-1 bg-pink mx-auto mb-10"></div>
+            <h2 class="text-4xl md:text-6xl mb-6">Layanan Logistik Denpasar</h2>
+            <p class="text-xl opacity-80 tracking-widest uppercase">Kami menjangkau seluruh area Denpasar dan sekitarnya.</p>
+        </div>
+    </section>
+
+    <!-- Section 7: Logistics Detail (Slide 7) -->
+    <section class="flex flex-col md:flex-row min-h-[600px]">
+        <div class="md:w-1/2 flex items-center justify-center bg-soft-white p-12 lg:p-20">
+            <div class="max-w-xl">
+                <h2 class="text-4xl font-bold text-dark-blue mb-8 relative">
+                    Gratis Antar-Jemput
+                    <span class="absolute -bottom-4 left-0 w-16 h-1 bg-pink"></span>
+                </h2>
+                <p class="text-lg text-gray-600 mb-12">Layanan antar-jemput rutin khusus Salon & Spa tanpa biaya tambahan untuk wilayah Denpasar.</p>
+                <div class="space-y-8">
+                    <div class="flex items-center gap-6">
+                        <i class="fa-solid fa-truck-clock text-4xl text-dark-blue"></i>
+                        <span class="text-xl font-semibold">Jadwal Fleksibel & Tepat Waktu</span>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <i class="fa-solid fa-map-location-dot text-4xl text-pink"></i>
+                        <span class="text-xl font-semibold">Cakupan Luas di Area Bali</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gambar Delivery -->
+        <div class="md:w-1/2 bg-cover bg-center h-[400px] md:h-auto" style="background-image: url('https://images.unsplash.com/photo-1549037173-e3b717902c57?auto=format&fit=crop&q=80&w=1200');">
+        </div>
+    </section>
+
+    <!-- Section 8: Quality Icons (Slide 8) -->
+    <section class="section-padding bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-dark-blue mb-20 relative inline-block">
+                Standar Kualitas Premium
+                <span class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-pink"></span>
+            </h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-10 card-premium">
+                    <i class="fa-solid fa-microscope text-5xl text-dark-blue mb-8"></i>
+                    <h4 class="text-2xl mb-4">Higienis</h4>
+                    <p class="text-gray-500">Suhu air yang disesuaikan untuk membunuh kuman tanpa merusak serat.</p>
+                </div>
+                <div class="p-10 card-premium">
+                    <i class="fa-solid fa-sparkles text-5xl text-dark-blue mb-8"></i>
+                    <h4 class="text-2xl mb-4">Wangi Mewah</h4>
+                    <p class="text-gray-500">Parfum eksklusif yang meningkatkan kepuasan pelanggan saat layanan.</p>
+                </div>
+                <div class="p-10 card-premium">
+                    <i class="fa-solid fa-shield-heart text-5xl text-dark-blue mb-8"></i>
+                    <h4 class="text-2xl mb-4">Linen Care</h4>
+                    <p class="text-gray-500">Proses pelipatan yang rapi dan packing yang menjaga sterilitas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Promo (Slide 9) -->
+    <section id="promo" class="section-padding bg-soft-white relative overflow-hidden">
+        <div class="absolute top-1/2 left-0 transform -translate-y-1/2 w-96 h-96 bg-pink opacity-10 rounded-full blur-3xl -ml-48"></div>
+        <div class="container mx-auto px-6 max-w-5xl">
+            <h2 class="text-4xl font-bold text-dark-blue mb-20 text-center">Penawaran Eksklusif</h2>
+            <div class="bg-white p-12 rounded-2xl shadow-xl flex flex-col md:flex-row items-center gap-16 relative z-10 border-t-4 border-pink">
+                <div class="text-center md:text-left">
+                    <div class="text-[120px] font-serif font-bold text-pink leading-none">10%</div>
+                    <div class="text-dark-blue tracking-widest font-bold text-xl mt-2">DISCOUNT</div>
+                </div>
+                <div>
+                    <h3 class="text-4xl text-dark-blue mb-6">Promo Kemitraan Baru</h3>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Dapatkan potongan harga 10% untuk laundry di atas 10kg selama <strong>1 bulan pertama</strong> kerja sama.
+                    </p>
+                    <div class="inline-block bg-dark-blue text-white px-8 py-3 font-semibold rounded shadow-lg">
+                        Berlaku untuk seluruh mitra Salon di Bali.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Workflow (Slide 10) -->
+    <section class="section-padding bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-dark-blue mb-24 relative inline-block">
+                Alur Operasional
+                <span class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-pink"></span>
+            </h2>
+            <div class="grid md:grid-cols-4 gap-8 relative">
+                <div class="hidden md:block absolute top-12 left-0 w-full h-[2px] bg-gray-200 -z-10"></div>
+                
+                <div class="space-y-6">
+                    <div class="w-24 h-24 bg-dark-blue text-white rounded-full flex items-center justify-center text-3xl mx-auto shadow-xl relative ring-8 ring-white">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h4 class="text-2xl">Pickup</h4>
+                    <p class="text-gray-500 text-sm px-4">Penjemputan rutin harian di lokasi Salon Anda.</p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="w-24 h-24 bg-white text-dark-blue border-2 border-dark-blue rounded-full flex items-center justify-center text-3xl mx-auto shadow-xl relative ring-8 ring-white">
+                        <i class="fa-solid fa-soap"></i>
+                    </div>
+                    <h4 class="text-2xl">Processing</h4>
+                    <p class="text-gray-500 text-sm px-4">Pencucian & pengeringan standar premium.</p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="w-24 h-24 bg-white text-dark-blue border-2 border-dark-blue rounded-full flex items-center justify-center text-3xl mx-auto shadow-xl relative ring-8 ring-white">
+                        <i class="fa-solid fa-weight-scale"></i>
+                    </div>
+                    <h4 class="text-2xl">Weighing</h4>
+                    <p class="text-gray-500 text-sm px-4">Timbang kering untuk kejujuran biaya.</p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="w-24 h-24 bg-white text-dark-blue border-2 border-dark-blue rounded-full flex items-center justify-center text-3xl mx-auto shadow-xl relative ring-8 ring-white">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h4 class="text-2xl">Delivery</h4>
+                    <p class="text-gray-500 text-sm px-4">Pengantaran kembali tepat waktu & rapi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Pricing Table (Slide 11) -->
+    <section id="layanan" class="section-padding bg-soft-white">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <h2 class="text-4xl font-bold text-dark-blue mb-16 text-center">Paket Layanan Salon</h2>
+            <div class="overflow-x-auto bg-white rounded-xl shadow-lg border border-gray-100">
+                <table class="w-full text-left">
+                    <thead class="bg-dark-blue text-white">
+                        <tr>
+                            <th class="p-8 text-xl">Layanan</th>
+                            <th class="p-8 text-xl">Detail</th>
+                            <th class="p-8 text-xl">Harga Estimasi / KG</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr>
+                            <td class="p-8 font-bold">Standard Salon</td>
+                            <td class="p-8">Cuci + Lipat + Parfum + Timbang Kering</td>
+                            <td class="p-8 text-lg">Rp 7.000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-8 font-bold">Premium Salon</td>
+                            <td class="p-8">Cuci + Setrika + Parfum + Timbang Kering</td>
+                            <td class="p-8 text-lg">Rp 9.000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-8 font-bold text-pink">Logistik</td>
+                            <td class="p-8">Antar Jemput Harian (Denpasar)</td>
+                            <td class="p-8 text-lg font-bold text-green-600 tracking-widest">GRATIS</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="mt-8 text-center text-gray-400 italic">*Harga dapat disesuaikan dengan volume laundry bulanan salon Anda.</p>
+        </div>
+    </section>
+
+    <!-- Section 12: Footer/Contact (Slide 12 & 13) -->
+    <footer id="kontak" class="bg-soft-white border-t border-gray-100">
+        <!-- Message Box -->
+        <div class="container mx-auto px-6 py-24 text-center">
+            <h2 class="text-5xl md:text-7xl font-bold text-dark-blue mb-8">Mari Tumbuh Bersama</h2>
+            <p class="text-2xl text-gray-500 max-w-2xl mx-auto mb-16">
+                Tingkatkan efisiensi salon Anda dengan mitra laundry yang jujur, transparan, dan berkualitas tinggi di Bali.
+            </p>
+            
+            <div class="bg-white p-12 rounded-2xl shadow-2xl max-w-3xl mx-auto border-t-8 border-dark-blue">
+                <p class="text-2xl text-dark-blue font-semibold mb-12">
+                    Coba Layanan Kami Sekarang! <br>
+                    <span class="text-pink">Satu Kali Trial Gratis</span> (Maks. 5kg).
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-10">
+                    <a href="https://wa.me/6282342240701" target="_blank" class="flex items-center gap-6 p-6 rounded-lg bg-soft-white hover:bg-pink/5 transition duration-300">
+                        <i class="fa-brands fa-whatsapp text-4xl text-green-500"></i>
+                        <div class="text-left">
+                            <p class="text-xs uppercase tracking-widest font-bold text-gray-400">WhatsApp</p>
+                            <p class="text-xl font-bold text-dark-blue">0823-4224-0701</p>
+                        </div>
+                    </a>
+                    <div class="flex items-center gap-6 p-6 rounded-lg bg-soft-white hover:bg-pink/5 transition duration-300">
+                        <i class="fa-solid fa-location-dot text-4xl text-pink"></i>
+                        <div class="text-left">
+                            <p class="text-xs uppercase tracking-widest font-bold text-gray-400">Lokasi</p>
+                            <p class="text-xl font-bold text-dark-blue">Denpasar, Bali</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12">
+                    <a href="https://wa.me/6282342240701" target="_blank" class="btn-premium text-lg px-12 py-4">KLAIM TRIAL GRATIS SEKARANG</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-dark-blue py-10 text-center">
+            <div class="container mx-auto px-6">
+                <div class="flex items-center justify-center gap-4 mb-4">
+                    <img src="https://res.cloudinary.com/dot8xgmrq/image/upload/q_auto/f_auto/v1776174006/LOGO_HONEY_LAUNDRY_wwivng.png" alt="Honey Laundry" class="h-8 filter brightness-0 invert">
+                    <span class="font-bold tracking-widest text-white text-sm uppercase">Honey Laundry Bali</span>
+                </div>
+                <p class="text-white/40 text-xs tracking-widest uppercase">
+                    Premium Quality & Honesty Since 2024. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Animasi Scroll Reveal sederhana
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0');
+                    entry.target.classList.remove('translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        // Tambahkan class awal untuk animasi ke semua section
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
